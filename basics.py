@@ -40,16 +40,18 @@ print(describe(0, 0, 128))
 
 
 def describe_point(x, y):
-    """Describe where a point sits: the origin, on an axis, or in a quadrant."""
+    """Describe where a point sits: the origin, on an axis, or , "Q1", "Q2", "Q3", or "Q4", decided by whether x and y are positive or negative."""
     if x == 0 and y == 0:
         return "origin"
     if x == 0 or y == 0:
         return "on an axis"
-    return "in a quadrant"
+    return "Q1", "Q2", "Q3", "Q4"
 
 
 print(describe_point(0, 0))
 print(describe_point(0, -5))
 print(describe_point(3, 0))
 print(describe_point(-3, 4))
+
+ 
 

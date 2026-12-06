@@ -72,3 +72,13 @@ def invert(color):
 show("invert orange", invert(orange))
 show("invert teal", invert(teal))
 
+def quarter_color(color):
+    """Return the color at one-quarter strength, in whole numbers."""
+    new_color = []
+    for channel in color:
+        new_color.append(channel // 4)
+    return new_color
+
+show("quarter_color", ((191, 146, 64)))
+show("quarter_color", ((64, 128, 128)))
+show("quarter_color", ((145, 208, 193)))
